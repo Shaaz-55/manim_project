@@ -30,7 +30,7 @@ class CaptionTrack:
         if len(text) > 52:
             split = min((i for i,c in enumerate(text) if c == " "), key=lambda i: abs(i-len(text)/2))
             text = text[:split] + "\n" + text[split+1:]
-        caption = label(text, 29, [0,-3.23,0])
+        caption = label(text, 30, [0,-3.23,0], weight="MEDIUM").set_z_index(100)
         if caption.width > 13.15:
             caption.scale_to_fit_width(13.15)
         assert caption.height < 1.3
@@ -45,4 +45,6 @@ class CaptionTrack:
         self.scene.wait(seconds - fade)
         following = self.make_caption(index + 1)
         self.scene.play(FadeOut(self.current), FadeIn(following), run_time=fade, rate_func=linear)
+        following.set_opacity(1)
+        self.scene.bring_to_front(following)
         self.current = following
