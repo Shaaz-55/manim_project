@@ -4,7 +4,7 @@ How many arrows describe the movement of a grid? In two dimensions, just two.
 
 2
 00:00:06,000 --> 00:00:13,000
-The green arrow is one step right. The red arrow is one step up. Together they locate any input.
+Green points one step right. Red points one step up. Together they locate any input.
 
 3
 00:00:13,000 --> 00:00:20,000
@@ -12,7 +12,7 @@ Read the first column downwards. It says two steps right and one down.
 
 4
 00:00:20,000 --> 00:00:26,000
-The green tip lands there. The second column sends the red tip one right and one up.
+Green lands there. The second column sends red one right and one up.
 
 5
 00:00:26,000 --> 00:00:33,000
@@ -24,7 +24,7 @@ Use the same recipe after the grid moves. Start with green, then slide red to it
 
 7
 00:00:40,000 --> 00:00:46,000
-You land at three, zero. A times x equals v means x goes in and v comes out.
+You land at three, zero. In A times x equals v, x is the input.
 
 8
 00:00:46,000 --> 00:00:53,000

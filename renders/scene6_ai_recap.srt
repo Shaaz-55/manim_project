@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:06,000
+Two different sensor readings enter one neural network layer. Can it tell them apart?
+
+2
+00:00:06,000 --> 00:00:12,000
+Its linear part computes W times x. Readings differing by a null vector give identical outputs.
+
+3
+00:00:12,000 --> 00:00:17,000
+The column space of W contains exactly the outputs this multiplication can produce.
+
+4
+00:00:17,000 --> 00:00:23,000
+Map 784 inputs to 128 outputs. That caps the rank.
+
+5
+00:00:23,000 --> 00:00:29,000
+By rank-nullity, at least 656 independent input directions vanish.
+
+6
+00:00:29,000 --> 00:00:35,000
+PCA uses this idea deliberately. Project centered data onto one principal axis, and perpendicular differences disappear.
+
+7
+00:00:35,000 --> 00:00:42,000
+So remember, column space gives all possible outputs. Null space gives the inputs sent to zero.
+
+8
+00:00:42,000 --> 00:00:49,000
+Rank plus nullity counts the input dimensions.

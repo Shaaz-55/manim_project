@@ -20,4 +20,4 @@ This pink line passes through our starting dot. It maps to zero.
 
 6
 00:00:25,000 --> 00:00:30,000
-So remember, column space tracks reachable outputs. Null space tracks inputs sent to zero.
+Column space tracks outputs. Null space tracks inputs sent to zero.

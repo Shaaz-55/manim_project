@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:07,000
+Where did the two input dimensions go? The flattened grid has one independent output direction.
+
+2
+00:00:07,000 --> 00:00:13,000
+Meanwhile, one independent input direction disappears. The dimension of the null space is called nullity.
+
+3
+00:00:13,000 --> 00:00:19,000
+One reachable direction plus one lost direction accounts for both dimensions we started with.
+
+4
+00:00:19,000 --> 00:00:25,000
+Our first matrix fills the plane. Only the zero vector maps to zero.
+
+5
+00:00:25,000 --> 00:00:31,000
+That's rank two and nullity zero. Two plus zero also accounts for both input dimensions.
+
+6
+00:00:31,000 --> 00:00:37,000
+This works for rectangular matrices too. Each column corresponds to one input dimension.
+
+7
+00:00:37,000 --> 00:00:45,000
+So remember, rank plus nullity equals the number of input dimensions. That's the rank-nullity theorem.

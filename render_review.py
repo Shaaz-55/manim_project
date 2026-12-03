@@ -1,4 +1,4 @@
-"""Render a silent review pair, package it for QuickTime, and verify caption pixels."""
+"""Render a captioned clip, package it for QuickTime, and verify caption pixels."""
 import argparse
 import json
 import os
@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from config import CAPTION_FADE_SECONDS, SCENES
+from config import CAPTION_FADE_SECONDS, CLIPS, MASTER_FPS
 
 ROOT = Path(__file__).resolve().parent
 
@@ -77,30 +77,30 @@ def check_video(path, cues, clean):
 
 
 def render(number, source, scene_class, quality):
-    cues = SCENES[number-1]
-    stem = source.stem
-    with TemporaryDirectory(dir=ROOT/"renders") as tmp:
+    cues = CLIPS[number][3]
+    name = source.stem
+    destination = ROOT / "renders"
+    if quality == "h":
+        destination /= "1080p"
+    destination.mkdir(parents=True, exist_ok=True)
+    fps = MASTER_FPS if quality == "h" else 15
+    with TemporaryDirectory(dir=destination) as tmp:
         staging = Path(tmp)
-        for clean in (False,True):
-            name = stem + ("_clean" if clean else "")
-            env = {**os.environ, "CLEAN_VIDEO":str(int(clean))}
-            # A fresh media directory prevents either variant inheriting old partial movies.
-            media = staging/name
-            subprocess.run([sys.executable,"-m","manim",f"-q{quality}","--disable_caching",
-                            "--media_dir",str(media),str(source),scene_class],env=env,check=True)
-            rendered, = media.glob(f"videos/**/{scene_class}.mp4")
-            output = staging/f"{name}.mp4"
-            subprocess.run(["ffmpeg","-v","error","-i",str(rendered),"-map","0:v:0","-an","-sn",
-                            "-c:v","libx264","-profile:v","main","-pix_fmt","yuv420p","-tag:v","avc1",
-                            "-crf","16","-movflags","+faststart",str(output)],check=True)
-            check_video(output,cues,clean)
-        for output in staging.glob("*.mp4"):
-            output.replace(ROOT/"renders"/output.name)
+        env = {**os.environ, "CLEAN_VIDEO":"0"}
+        subprocess.run([sys.executable,"-m","manim",f"-q{quality}","--fps",str(fps),"--disable_caching",
+                        "--media_dir",str(staging/"media"),str(source),scene_class],env=env,check=True)
+        rendered, = (staging/"media").glob(f"videos/**/{scene_class}.mp4")
+        output = staging/f"{name}.mp4"
+        subprocess.run(["ffmpeg","-v","error","-i",str(rendered),"-map","0:v:0","-an","-sn",
+                        "-c:v","libx264","-preset","veryfast","-profile:v","main","-pix_fmt","yuv420p",
+                        "-tag:v","avc1","-crf","16","-movflags","+faststart",str(output)],check=True)
+        check_video(output,cues,False)
+        output.replace(destination/output.name)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("number",type=int,choices=range(1,7))
+    parser.add_argument("number",type=int,choices=range(7))
     parser.add_argument("source",type=Path)
     parser.add_argument("scene_class")
     parser.add_argument("--quality",choices=("l","h"),default="l")

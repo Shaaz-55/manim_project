@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:07,000
+Which inputs reach zero? Try two steps left and one up.
+
+2
+00:00:07,000 --> 00:00:15,000
+Two steps backwards along the first transformed arrow take you to minus two, minus four. Add the second arrow.
+
+3
+00:00:15,000 --> 00:00:22,000
+You're back at the origin. The two moves cancel exactly.
+
+4
+00:00:22,000 --> 00:00:29,000
+Double that input. You double both contributions, so they still cancel. The same goes for any multiple.
+
+5
+00:00:29,000 --> 00:00:36,000
+These multiples form a pink input line. Every arrow on it shrinks to zero.
+
+6
+00:00:36,000 --> 00:00:43,000
+Have we found every solution? The first output coordinate is x plus two y.
+
+7
+00:00:43,000 --> 00:00:50,000
+The second is twice the first. Both vanish exactly when x plus two y equals zero.
+
+8
+00:00:50,000 --> 00:00:57,000
+The solutions trace the same pink line. Together, these inputs form the null space.
+
+9
+00:00:57,000 --> 00:01:04,000
+Start off the pink line at one, zero. It lands at one, two on the yellow output line.
+
+10
+00:01:04,000 --> 00:01:11,000
+Add minus two, one. The new input is minus one, one. Where does it land?
+
+11
+00:01:11,000 --> 00:01:18,000
+At one, two again. The extra input contributes zero, so both dots land together.
+
+12
+00:01:18,000 --> 00:01:25,000
+Slide anywhere along this parallel line of starting points. Every one has exactly the same output.
+
+13
+00:01:25,000 --> 00:01:31,000
+Our first matrix fills the plane. Only the zero vector reaches zero.
+
+14
+00:01:31,000 --> 00:01:38,000
+For square matrices, some input direction vanishes exactly when the determinant is zero.
+
+15
+00:01:38,000 --> 00:01:45,000
+So remember, moving along a null direction changes the input and preserves the output.

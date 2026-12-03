@@ -1,6 +1,6 @@
 1
 00:00:00,000 --> 00:00:07,000
-Which targets can these columns reach? Start at the origin and aim for the point two units straight up.
+Which targets can these columns reach? Aim for the point two units straight up.
 
 2
 00:00:07,000 --> 00:00:15,000
@@ -16,7 +16,7 @@ Together they cover the plane. Gather every possible output into one set, and yo
 
 5
 00:00:30,000 --> 00:00:37,000
-Here the column space has two dimensions. Its dimension is called the rank, so this matrix has rank two.
+The column space has two dimensions. Its dimension is the rank, so this matrix has rank two.
 
 6
 00:00:37,000 --> 00:00:44,000

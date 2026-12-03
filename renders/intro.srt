@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:03,000
+Where can a matrix send a point?
+
+2
+00:00:03,000 --> 00:00:10,000
+We'll cover column space, null space, rank and nullity, and why they matter for AI.

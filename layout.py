@@ -48,3 +48,20 @@ class CaptionTrack:
         following.set_opacity(1)
         self.scene.bring_to_front(following)
         self.current = following
+
+
+def lesson_header(scene, title_text):
+    from manim import Rectangle, RIGHT
+    scene.camera.background_color = cfg.BACKGROUND
+    def rail(height, y):
+        return Rectangle(width=14.3, height=height, stroke_width=0, fill_opacity=1,
+                         fill_color=cfg.STRIP).move_to([0,y,0])
+    title = label(title_text,33,[0,3.6,0],weight="BOLD").to_edge(-RIGHT,buff=.65)
+    scene.add(rail(.8,3.6),title,rail(1.5,-3.25))
+    return tuple(scene.mobjects)
+
+
+def graph_cards():
+    from manim import VGroup
+    return VGroup(panel(9.65,5.52,[-1.92,.38,0],cfg.PANEL),
+                  panel(3.7,5.52,[4.92,.38,0],cfg.PANEL))
