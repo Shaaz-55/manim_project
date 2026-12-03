@@ -1,0 +1,38 @@
+name siunitx
+category Package
+revision 80998
+shortdesc A comprehensive (SI) units package
+longdesc Physical quantities have both numbers and units, and each
+longdesc physical quantity should be expressed as the product of a
+longdesc number and a unit. Typesetting physical quantities requires
+longdesc care to ensure that the combined mathematical meaning of the
+longdesc number-unit combination is clear. In particular, the SI units
+longdesc system lays down a consistent set of units with rules on how
+longdesc these are to be used. However, different countries and
+longdesc publishers have differing conventions on the exact appearance
+longdesc of numbers (and units). The siunitx package provides a set of
+longdesc tools for authors to typeset quantities in a consistent way.
+longdesc The package has an extended set of configuration options which
+longdesc make it possible to follow varying typographic conventions with
+longdesc the same input syntax. The package includes automated
+longdesc processing of numbers and units, and the ability to control
+longdesc tabular alignment of numbers.
+containersize 71108
+containerchecksum 28ffc890e41d90a1c97a6ed06912eea7ad557aa61181e1f5bf25e2838a753424592281e2ff9fc4874ea8e03711aa14a33e898567b3c04154cd242325194ddcd5
+doccontainersize 714048
+doccontainerchecksum 4025ebe2b8e8205afabd399355f91bdfbe9e68c3472950d834f570a476c97fc7f678b06b2a01b13da458f6869b92a106f95c1c5f4d8f1be42c6f56b756ad1113
+srccontainersize 131828
+srccontainerchecksum 1de846dc663d66db1dc5b000e08afd4e7c602b1a0f064aedeeb2f25d62895a766f3c474b58441385739f1687e236ac2ee868e98cbe1ea792e60358158f1594f1
+runfiles size=167
+ texmf-dist/tex/latex/siunitx/siunitx-abbreviations.cfg
+ texmf-dist/tex/latex/siunitx/siunitx-binary.cfg
+ texmf-dist/tex/latex/siunitx/siunitx-v2.sty
+ texmf-dist/tex/latex/siunitx/siunitx-version-1.cfg
+ texmf-dist/tex/latex/siunitx/siunitx.sty
+catalogue-contact-bugs https://github.com/josephwright/siunitx/issues
+catalogue-contact-home https://www.texdev.net
+catalogue-contact-repository https://github.com/josephwright/siunitx
+catalogue-ctan /macros/latex/contrib/siunitx
+catalogue-license lppl1.3c
+catalogue-topics scientific-docs tagged-pdf units
+catalogue-version 3.6.7

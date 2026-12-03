@@ -1,0 +1,24 @@
+name wasysym
+category Package
+revision 77682
+shortdesc LaTeX support for the wasy fonts
+longdesc The wasy (Waldi Symbol) font by Roland Waldi provides many
+longdesc glyphs like male and female symbols and astronomical symbols,
+longdesc as well as the complete lasy font set and other odds and ends.
+longdesc This package implements an easy to use interface for these
+longdesc symbols.
+containersize 3676
+containerchecksum d16faae0e804480afb051587d4da04b36a0f68b0d2fc24633f30ebb64db33584d1d49765d5428de4aa37eb8204155d76f6b23bd4baea83969b99f120b7e4d2d8
+doccontainersize 163244
+doccontainerchecksum a1c2d08069b836d759e7ba9844549b846ea183dbdd4e4df926bcc8d1cf7f436b5f7a5c93fc10e70f64dd9e456f5d7cbd8d51d22e19f3f02b05e2230b113bf7bb
+srccontainersize 9048
+srccontainerchecksum e2f4718a90eb303c1cfd1b1540a229f5bc3e8f1fb6a1288919ba47dd85246a9328147ccae8ebb07bb9c78a03417f5b07fd685d1be068e7e1a26ee1cce5d3015e
+runfiles size=5
+ texmf-dist/tex/latex/wasysym/uwasy.fd
+ texmf-dist/tex/latex/wasysym/uwasyvar.fd
+ texmf-dist/tex/latex/wasysym/wasysym.sty
+catalogue-also wasy wasy-type1
+catalogue-ctan /macros/latex/contrib/wasysym
+catalogue-license lppl1.3c
+catalogue-topics font-supp tagged-pdf-partially
+catalogue-version 2.4

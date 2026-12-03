@@ -1,0 +1,18 @@
+name ifmtarg
+category Package
+revision 81064
+shortdesc If-then-else command for processing potentially empty arguments
+longdesc This package provides a command for the LaTeX programmer for
+longdesc testing whether an argument is empty.
+containersize 712
+containerchecksum f83b8fca429c4fae823ba16a9410d81537db1ddd3e5e1ee2ff583048fe9e0e7cf1e069132482ebda86615b565244133409ce864d56473e1fbd052a2e8b98ddd0
+doccontainersize 62836
+doccontainerchecksum da4e95825b9c5e8f084788f0ad1f0afdb6bdd17041c4e775ce1ee5fe0e2dfff6f8dc3f868a7962cc880e189f86fa8cedf51f493f8c91c78f88ff4dcb8a4355f8
+runfiles size=1
+ texmf-dist/tex/latex/ifmtarg/ifmtarg.sty
+catalogue-contact-bugs https://github.com/LaTeX-Package-Repositories/herries-press/issues
+catalogue-contact-repository https://github.com/LaTeX-Package-Repositories/herries-press
+catalogue-ctan /macros/latex/contrib/ifmtarg
+catalogue-license lppl1.3c
+catalogue-topics macro-supp tagged-pdf
+catalogue-version 1.2c

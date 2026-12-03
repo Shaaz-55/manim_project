@@ -1,0 +1,27 @@
+name biber
+category Package
+revision 81372
+shortdesc A BibTeX replacement for users of BibLaTeX
+longdesc Biber is a BibTeX replacement for users of BibLaTeX. Biber
+longdesc supports full UTF-8, can (re)-encode input and output, supports
+longdesc highly configurable sorting, dynamic bibliography sets and many
+longdesc other features. The CTAN distribution offers a compressed tar
+longdesc archive of the sources, etc., together with binary
+longdesc distributions for a variety of platforms. Note: on SourceForge
+longdesc biber is formally named biblatex-biber, to distinguish it from
+longdesc an earlier (now apparently moribund) project called biber.
+depend biber.ARCH
+containersize 728
+containerchecksum 1bcd63ccd770e55e3a1068c2e8ac4aa1643c017b98b6084bcff88fad7d01609d3ec601026ca62a0e05698c6059cce03c8ef852f3dcbd77e54c3dd07d081ad872
+doccontainersize 268520
+doccontainerchecksum 40ed7b81ef48a2abc080449061acbb0d9a0a314daf85ca301d55ceadad2c3b390b110e5c4d4cc43eac1e2104bf6eb30735526130612d35ae54b8f4723fb77a7f
+srccontainersize 987996
+srccontainerchecksum f9462b3c1d95ef68afc36841d0b7d92c076a50e6c817f997755d7ea53ee427ed82548cc6ba9acd80bc71f6dc2a1fdd5c5fb4a64c958037fc34351dc19b641c93
+catalogue-also bibtex crosstex biblatex
+catalogue-contact-bugs https://github.com/plk/biber/issues
+catalogue-contact-home https://biblatex-biber.sourceforge.net/
+catalogue-contact-repository https://github.com/plk/biber
+catalogue-ctan /biblio/biber/base
+catalogue-license artistic2
+catalogue-topics biblio
+catalogue-version 2.22

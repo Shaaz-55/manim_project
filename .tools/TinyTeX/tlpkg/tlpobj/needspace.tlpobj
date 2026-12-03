@@ -1,0 +1,21 @@
+name needspace
+category Package
+revision 81061
+shortdesc Insert pagebreak if not enough space
+longdesc Provides commands to disable pagebreaking within a given
+longdesc vertical space. If there is not enough space between the
+longdesc command and the bottom of the page, a new page will be started.
+containersize 956
+containerchecksum e1d59ae58285b27440edd267ee5a6ac02a7bbda02859d70aa5e93833c4674f97b8eb14c43ab5b69fec79f695b9d6cde74ed8c4127b8e85b1583a020f1766f1cc
+doccontainersize 49436
+doccontainerchecksum 3c2304c26b8741a61bdddf9405643361c1f240be3fab17c4df3a2a464bca50cba0384c1d151420081c4600a037f961ba9f188ae56471cd0332a93ff264849c63
+srccontainersize 2308
+srccontainerchecksum 69205801dbd8138e8fc37fd3870fd36330800182559ca656eb77432ab81f24595b1b65576a0a9442a1c5458250e36cee34271ecf3afec01e59a865682c80694d
+runfiles size=1
+ texmf-dist/tex/latex/needspace/needspace.sty
+catalogue-contact-bugs https://github.com/LaTeX-Package-Repositories/herries-press/issues
+catalogue-contact-repository https://github.com/LaTeX-Package-Repositories/herries-press
+catalogue-ctan /macros/latex/contrib/needspace
+catalogue-license lppl1.3c
+catalogue-topics layout tagged-pdf
+catalogue-version 1.3f

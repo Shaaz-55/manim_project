@@ -1,0 +1,23 @@
+name fancyvrb
+category Package
+revision 81365
+shortdesc Sophisticated verbatim text
+longdesc Flexible handling of verbatim text including: verbatim commands
+longdesc in footnotes; a variety of verbatim environments with many
+longdesc parameters; ability to define new customized verbatim
+longdesc environments; save and restore verbatim text and environments;
+longdesc write and read files in verbatim mode; build example
+longdesc environments (showing both result and verbatim source).
+containersize 13948
+containerchecksum 8ad87c8d734aca79d222b39534e46bbefc32abad265fe4864fba8565be65aebd53bcbfa2d387384a9d26684bdec29e57c1c170f8f96b9b9bdeba551f726dc641
+doccontainersize 319140
+doccontainerchecksum beb82158539ee2fdbbab65d28b9d7e85691376b0a24760a051d3eb489ff30019f8aab67fd5d1e4cb7268a88334f0c764e6aa8db674c9404de4f2a62a00b9a6d0
+runfiles size=19
+ texmf-dist/tex/latex/fancyvrb/fancyvrb-ex.sty
+ texmf-dist/tex/latex/fancyvrb/fancyvrb.sty
+ texmf-dist/tex/latex/fancyvrb/hbaw.sty
+ texmf-dist/tex/latex/fancyvrb/hcolor.sty
+catalogue-ctan /macros/latex/contrib/fancyvrb
+catalogue-license lppl1.3
+catalogue-topics macro-demo tagged-pdf-partially verbatim
+catalogue-version 4.9

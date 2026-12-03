@@ -1,0 +1,22 @@
+name figureversions
+category Package
+revision 79461
+shortdesc Figure versions for LaTeX
+longdesc The figureversions package defines several commands to switch
+longdesc between figure versions, which determine the appearance of
+longdesc numbers in your document. The package works with many font
+longdesc packages available on CTAN as well as with most OpenType fonts
+longdesc under XeTeX and LuaTeX in combination with fontspec.
+containersize 3332
+containerchecksum 97a437fd86b22228afa9659e8b6bb47cc9a8d1a3f1bec02131dd1aa934bd48304b6f1b090518df0ede59aa39b3a2d34d01cd7955815afaceb1e0de71fa9a8dd8
+doccontainersize 114168
+doccontainerchecksum d92c8f1f9081537e3942bc1e3a25ec22aa4f23ea7a760a8ede667b144b37534e3b68eda5fe48b6fba52cef2990478f6856b1691ae3d2644e009a5161bcfd7ff3
+srccontainersize 9456
+srccontainerchecksum 2c2ea0b605348c1ec23271fa33c95e72152fe2d57545a5d95e39ae6ff0c5277e5e07db5697537ceeed4fc7ff3d2cc4e7f2e536f4b564113eec7e767ff8eed4ee
+runfiles size=5
+ texmf-dist/tex/latex/figureversions/figureversions.sty
+catalogue-contact-development https://github.com/ummels/figureversions
+catalogue-ctan /macros/latex/contrib/figureversions
+catalogue-license lppl1.3c
+catalogue-topics font-sel layout numbers typesetting
+catalogue-version 1.0.1

@@ -1,0 +1,47 @@
+name doublestroke
+category Package
+revision 77682
+shortdesc Typeset mathematical double stroke symbols
+longdesc A font based on Computer Modern Roman useful for typesetting
+longdesc the mathematical symbols for the natural numbers (N), whole
+longdesc numbers (Z), rational numbers (Q), real numbers (R) and complex
+longdesc numbers (C); coverage includes all Roman capital letters, '1',
+longdesc 'h' and 'k'. The font is available both as Metafont source and
+longdesc in Adobe Type 1 format, and LaTeX macros for its use are
+longdesc provided. The fonts appear in the blackboard bold sampler.
+execute addMap dstroke.map
+containersize 67020
+containerchecksum 8d27e4734b1cda6f284ce8670e55feadb5d8158e2ca211ba8db3c74ccf035f56186d97c01b50645851448622dcbcd8be33bf4104500e5d6f6e5bc31f0ed6de27
+doccontainersize 94088
+doccontainerchecksum 59cf2885e14734dc3761a0adadc77a309ca7e44f9ac040e75f62830cd1eb9455ef5846ce42ea6309c908015ad2818fb970e0a4b2f99d915b408ee4d89d3a3730
+runfiles size=58
+ texmf-dist/fonts/map/dvips/doublestroke/dstroke.map
+ texmf-dist/fonts/source/public/doublestroke/dsrom.mf
+ texmf-dist/fonts/source/public/doublestroke/dsrom10.mf
+ texmf-dist/fonts/source/public/doublestroke/dsrom12.mf
+ texmf-dist/fonts/source/public/doublestroke/dsrom8.mf
+ texmf-dist/fonts/source/public/doublestroke/dsromo.mf
+ texmf-dist/fonts/source/public/doublestroke/dsromu.mf
+ texmf-dist/fonts/source/public/doublestroke/dsss10.mf
+ texmf-dist/fonts/source/public/doublestroke/dsss12.mf
+ texmf-dist/fonts/source/public/doublestroke/dsss8.mf
+ texmf-dist/fonts/tfm/public/doublestroke/dsrom10.tfm
+ texmf-dist/fonts/tfm/public/doublestroke/dsrom12.tfm
+ texmf-dist/fonts/tfm/public/doublestroke/dsrom8.tfm
+ texmf-dist/fonts/tfm/public/doublestroke/dsss10.tfm
+ texmf-dist/fonts/tfm/public/doublestroke/dsss12.tfm
+ texmf-dist/fonts/tfm/public/doublestroke/dsss8.tfm
+ texmf-dist/fonts/type1/public/doublestroke/dsrom10.pfb
+ texmf-dist/fonts/type1/public/doublestroke/dsrom12.pfb
+ texmf-dist/fonts/type1/public/doublestroke/dsrom8.pfb
+ texmf-dist/fonts/type1/public/doublestroke/dsss10.pfb
+ texmf-dist/fonts/type1/public/doublestroke/dsss12.pfb
+ texmf-dist/fonts/type1/public/doublestroke/dsss8.pfb
+ texmf-dist/tex/latex/doublestroke/Udsrom.fd
+ texmf-dist/tex/latex/doublestroke/Udsss.fd
+ texmf-dist/tex/latex/doublestroke/dsfont.sty
+catalogue-also bbm bbold mbboard
+catalogue-ctan /fonts/doublestroke
+catalogue-license other-free
+catalogue-topics font font-maths font-type1 font-mf font-bbd tagged-pdf-partially
+catalogue-version 1.111

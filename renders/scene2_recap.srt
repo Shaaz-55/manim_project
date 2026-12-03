@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:06,000
+How many arrows describe the movement of a grid? In two dimensions, just two.
+
+2
+00:00:06,000 --> 00:00:13,000
+The green arrow is one step right. The red arrow is one step up. Together they locate any input.
+
+3
+00:00:13,000 --> 00:00:20,000
+Read the first column downwards. It says two steps right and one down.
+
+4
+00:00:20,000 --> 00:00:26,000
+The green tip lands there. The second column sends the red tip one right and one up.
+
+5
+00:00:26,000 --> 00:00:33,000
+Now choose the input one, one. On the original grid, that's one green step plus one red step.
+
+6
+00:00:33,000 --> 00:00:40,000
+Use the same recipe after the grid moves. Start with green, then slide red to its tip.
+
+7
+00:00:40,000 --> 00:00:46,000
+You land at three, zero. A times x equals v means x goes in and v comes out.
+
+8
+00:00:46,000 --> 00:00:53,000
+At the origin, both step counts are zero. That's why every matrix transformation leaves the origin fixed.
+
+9
+00:00:53,000 --> 00:01:00,000
+So remember, the columns tell you where the basis arrows land. Combine those arrows to find any output.

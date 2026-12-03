@@ -1,0 +1,32 @@
+name mathalpha
+category Package
+revision 81280
+shortdesc General package for loading maths alphabets in LaTeX
+longdesc Package mathalfa was renamed to mathalpha. For backward
+longdesc compatibility the old name will continue to be recognized in
+longdesc LaTeX documents. The package provides means of loading maths
+longdesc alphabets (such as are normally addressed via macros \mathcal,
+longdesc \mathbb, \mathfrak and \mathscr), offering various features
+longdesc normally missing in existing packages for this job.
+execute addMap mathalpha.map
+containersize 127172
+containerchecksum a41d949be747c6cb33677eace297f0b46f72287843788801d15128c3c77bfdfe518c9da40fa6794d0c034914a54d395d4855f4754ba0a90b13379d6ee28329a6
+doccontainersize 1524316
+doccontainerchecksum 2b8c1f609528f55b95e09240e3ad43575a59972be704024a2904c19212553eeef9126c04664fbba872606515853f68a1492f45aa84f0b823c77bfe7c1c950cee
+runfiles size=52
+ texmf-dist/fonts/map/dvips/mathalpha/mathalpha.map
+ texmf-dist/fonts/tfm/public/mathalpha/mathalpha-ncmbb-bold.tfm
+ texmf-dist/fonts/tfm/public/mathalpha/mathalpha-ncmbb-book.tfm
+ texmf-dist/fonts/tfm/public/mathalpha/mathalpha-ncmbb-regular.tfm
+ texmf-dist/fonts/type1/public/mathalpha/mathalpha-ncmbb-bold.pfb
+ texmf-dist/fonts/type1/public/mathalpha/mathalpha-ncmbb-book.pfb
+ texmf-dist/fonts/type1/public/mathalpha/mathalpha-ncmbb-regular.pfb
+ texmf-dist/tex/latex/mathalpha/mathalfa.sty
+ texmf-dist/tex/latex/mathalpha/mathalpha.sty
+catalogue-alias mathalfa
+catalogue-contact-bugs https://github.com/LaTeX-Package-Repositories/msharpe/issues
+catalogue-contact-repository https://github.com/LaTeX-Package-Repositories/msharpe
+catalogue-ctan /macros/latex/contrib/mathalpha
+catalogue-license lppl1.3c
+catalogue-topics maths tagged-pdf-partially
+catalogue-version 1.150

@@ -1,0 +1,21 @@
+name kvoptions
+category Package
+revision 81194
+shortdesc Key value format for package options
+longdesc This package offers support for package authors who want to use
+longdesc options in key-value format for their package options.
+containersize 7212
+containerchecksum 6d62817dd3fde31212a589cadf6009bc5001e1ecb840f801a62ce0ae4a794be17823e51e1ac64797eeeb1ffdf1df6452c6d727363eb77f0d5a2deb2d8a8b1059
+doccontainersize 478948
+doccontainerchecksum 4e1aebdd2c76641b1f2a8df0e9773c23556323cc3a2ad6483350546a46eb367a6e97a8000e731a22cbd485aafb4b231e11a1ef62ac29648ca41a2892201f2779
+srccontainersize 21288
+srccontainerchecksum bd3f99891249e472748bf6361bda63b2986c163df242be8a4f4ff5d773a3dacc048b0d7cdea8ec3239730575c41d39f6f932927cbb006ae1fb5546276b3c31dc
+runfiles size=10
+ texmf-dist/tex/latex/kvoptions/kvoptions-patch.sty
+ texmf-dist/tex/latex/kvoptions/kvoptions.sty
+catalogue-contact-bugs https://github.com/LaTeX-Package-Repositories/kvoptions/issues
+catalogue-contact-repository https://github.com/LaTeX-Package-Repositories/kvoptions
+catalogue-ctan /macros/latex/contrib/kvoptions
+catalogue-license lppl1.3
+catalogue-topics keyval tagged-pdf
+catalogue-version 3.17

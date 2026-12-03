@@ -1,0 +1,8 @@
+name dvisvgm.universal-darwin
+category TLCore
+revision 77987
+shortdesc universal-darwin files of dvisvgm
+containersize 2470940
+containerchecksum 9e357e48f4249985c3fdf6f3e7b5be1e14a1ba87a70d1ccb583e4d87a8cc3adcf0ff2ef286f09002aedd1243c82f67a56339d597f421087dfaa17c5911866dd4
+binfiles arch=universal-darwin size=1870
+ bin/universal-darwin/dvisvgm

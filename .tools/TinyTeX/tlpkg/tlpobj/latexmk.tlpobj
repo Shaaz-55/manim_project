@@ -1,0 +1,26 @@
+name latexmk
+category Package
+revision 81297
+shortdesc Fully automated LaTeX document generation
+longdesc Latexmk completely automates the process of generating a LaTeX
+longdesc document. Given the source files for a document, latexmk issues
+longdesc the appropriate sequence of commands to generate a .dvi, .ps,
+longdesc .pdf or hardcopy version of the document. An important feature
+longdesc is the preview continuous mode, where the script watches all of
+longdesc the source files (primary file and included TeX and graphics
+longdesc files), and reruns LaTeX, etc., whenever a source file has
+longdesc changed. Thus a previewer can offer a display of the document's
+longdesc latest state.
+depend latexmk.ARCH
+containersize 142976
+containerchecksum ac3b559457f7d5f5fcabf78176e492d523557a4b2877f98134c353734d6da0026cbaa4f0f63a272b0abeb3f157eb46a69911bed1f3ee655f1dc91c91e0d43e6c
+doccontainersize 545540
+doccontainerchecksum 9aebfe692b4b7c80ec8b9bf67a7f9526f26a5c5dcb82b3434daa0db1441de5a90d323c56519301df2cd321b3011a44a70fb3e4c25dd284797266e93f0534ad96
+runfiles size=154
+ texmf-dist/scripts/latexmk/latexmk.pl
+catalogue-also latexn prv arara
+catalogue-contact-home https://www.cantab.net/users/johncollins/latexmk/index.html
+catalogue-ctan /support/latexmk
+catalogue-license gpl2
+catalogue-topics compilation
+catalogue-version 4.90

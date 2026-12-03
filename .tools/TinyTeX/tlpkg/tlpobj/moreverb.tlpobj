@@ -1,0 +1,26 @@
+name moreverb
+category Package
+revision 80949
+shortdesc Extended verbatim
+longdesc A collection of verbatim facilities that provide line-numbered
+longdesc verbatim, verbatim that obeys TAB characters, verbatim input
+longdesc and verbatim output to file. The package makes use of the LaTeX
+longdesc required verbatim package. The package is formed from a series
+longdesc of small pieces, and is somewhat unstructured. The user who
+longdesc looks for thought-through verbatim facilities is advised to
+longdesc consider using the fancyvrb package in place of moreverb.
+containersize 2352
+containerchecksum 0876a0157a4c5503b9fda28a7b4e2b8a91afc5b734a26e818638a5a3f34ce46fd654ca2a490782d92130e52d67ed793d2b8c77765721ecaf981b517d2e86931c
+doccontainersize 151612
+doccontainerchecksum 0e208d52047cc6d6d321bf1eda91765d1e38b743df2f8c1bd4af73dedd932b538e7a52947f8dcfd15ac2446fa06a08d39e719726a7c02cb87c368d2f0c711e40
+srccontainersize 6808
+srccontainerchecksum 29344003ba950f4927928f439374c4574e90a402322f777dd92415a3da4574165e6817553da688b5e9c5e4b21325aa44decc02d9e30799c077d0a0f4509a9945
+runfiles size=2
+ texmf-dist/tex/latex/moreverb/moreverb.sty
+catalogue-also vrb fancyvrb
+catalogue-contact-repository https://github.com/LaTeX-Package-Repositories/moreverb
+catalogue-contact-support https://github.com/LaTeX-Package-Repositories/moreverb/issues
+catalogue-ctan /macros/latex/contrib/moreverb
+catalogue-license lppl1.3c
+catalogue-topics tagged-pdf-incompatible verbatim
+catalogue-version 2026/10/26 2.3b

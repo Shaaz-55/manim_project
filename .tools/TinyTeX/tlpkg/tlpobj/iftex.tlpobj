@@ -1,0 +1,28 @@
+name iftex
+category Package
+revision 81180
+shortdesc Am I running under pdfTeX, XeTeX or LuaTeX?
+longdesc The package, which works both for Plain TeX and for LaTeX,
+longdesc defines the \ifPDFTeX, \ifXeTeX, and \ifLuaTeX conditionals for
+longdesc testing which engine is being used for typesetting. The package
+longdesc also provides the \RequirePDFTeX, \RequireXeTeX, and
+longdesc \RequireLuaTeX commands which throw an error if pdfTeX, XeTeX
+longdesc or LuaTeX (respectively) is not the engine in use.
+containersize 3276
+containerchecksum 5c64a42ca687120e5e5d8f0260ada903e60a79d5ca443ea8e7137c5953137a46421ab1f3d198ceb3103c6f9e59219e6d837adba2ac64c6e63efe7a4eb1d594f4
+doccontainersize 230700
+doccontainerchecksum 1b974fdb6c7ce070a29f90d167e582533abe83ded6b7833b1cbac703071318bf7841d795146926482f75954bf5792c8d93d3da3c1790265664f72591a0667258
+runfiles size=7
+ texmf-dist/tex/generic/iftex/ifetex.sty
+ texmf-dist/tex/generic/iftex/ifluatex.sty
+ texmf-dist/tex/generic/iftex/ifpdf.sty
+ texmf-dist/tex/generic/iftex/iftex.sty
+ texmf-dist/tex/generic/iftex/ifvtex.sty
+ texmf-dist/tex/generic/iftex/ifxetex.sty
+catalogue-also ifetex ifluatex ifpdf ifvtex ifxetex
+catalogue-contact-bugs https://github.com/latex3/iftex/issues
+catalogue-contact-repository https://github.com/latex3/iftex
+catalogue-ctan /macros/generic/iftex
+catalogue-license lppl1.3c
+catalogue-topics env-query macro-gen tagged-pdf
+catalogue-version 1.0h

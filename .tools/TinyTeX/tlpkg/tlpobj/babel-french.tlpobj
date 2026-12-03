@@ -1,0 +1,20 @@
+name babel-french
+category Package
+revision 81040
+shortdesc Babel contributed support for French
+longdesc The package provides support for the French language for the
+longdesc babel multilingual system.
+depend carlisle
+containersize 17792
+containerchecksum fc0a414f39d8949b24869f482ecd4d6ac06514d3625bf889b8640956dc36b0688ebb5115542d68996c74c4ca3ae1ca8e2e1bd1b1f5e3c7c60994bb77c93c3bc3
+doccontainersize 1140764
+doccontainerchecksum ee3e286e39bc4e732ed095c6847dcc06458739f82cd9902c7e98cc22134fcfe5d18752c529b9281e4ca49f2d3cc6c1e54375c2b97f08aa95a4b5fcc2ecbd10eb
+srccontainersize 60892
+srccontainerchecksum f5ab8082da08b1996245ca57ad14da523324f84f2012478d48cf8ba044bc78eb56b5cf099f20a19d92288ab6aca7657c4c65124bdabd574087144eee36621060
+runfiles size=34
+ texmf-dist/tex/generic/babel-french/french.ldf
+ texmf-dist/tex/generic/babel-french/french3.ldf
+ texmf-dist/tex/generic/babel-french/frenchb.lua
+catalogue-ctan /macros/latex/contrib/babel-contrib/french
+catalogue-license lppl1.3c
+catalogue-topics french multilingual-addon tagged-pdf

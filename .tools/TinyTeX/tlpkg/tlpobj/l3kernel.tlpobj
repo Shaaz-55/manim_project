@@ -1,0 +1,59 @@
+name l3kernel
+category Package
+revision 81255
+shortdesc LaTeX3 programming conventions
+longdesc The l3kernel bundle provides an implementation of the LaTeX3
+longdesc programmers' interface, as a set of packages that run under
+longdesc LaTeX2e. The interface provides the foundation on which the
+longdesc LaTeX3 kernel and other future code are built: it is an API for
+longdesc TeX programmers. The packages are set up so that the LaTeX3
+longdesc conventions can be used with regular LaTeX2e packages.
+longdesc Important: l3backend is now integrated in l3kernel!
+depend lua-uni-algos
+containersize 207880
+containerchecksum cb665ed437c287719f4b21498d3ab6d2549a62995bb363bef0b1b723febed3ee4731113a7ce880f046315290a2953c0b7be05dbb430979720e381c5c52b86840
+doccontainersize 12320616
+doccontainerchecksum 0fe24696ddca516dbf178ec274cb6f7e5e099a09d12153344309e92ae7ab197590c988dd6e54e355cfc184e74db2cfcb85ff37237f2fb5aa4c1cf8dd401f4e20
+srccontainersize 692172
+srccontainerchecksum 57dd863903a91deb58180c167433da7dd5e735f0f382f5abc5b82f0b00ae8d5d281d720936c0efd220338aee68a0bf9c6b4d36aac7a49b2f52fb607b11a82a6a
+runfiles size=453
+ texmf-dist/dvips/l3kernel/l3backend-dvips.pro
+ texmf-dist/tex/latex/l3kernel/expl3-code.tex
+ texmf-dist/tex/latex/l3kernel/expl3-generic.tex
+ texmf-dist/tex/latex/l3kernel/expl3.ltx
+ texmf-dist/tex/latex/l3kernel/expl3.lua
+ texmf-dist/tex/latex/l3kernel/expl3.sty
+ texmf-dist/tex/latex/l3kernel/l3backend-dvipdfmx.def
+ texmf-dist/tex/latex/l3kernel/l3backend-dvips.def
+ texmf-dist/tex/latex/l3kernel/l3backend-dvisvgm.def
+ texmf-dist/tex/latex/l3kernel/l3backend-hitex.def
+ texmf-dist/tex/latex/l3kernel/l3backend-luatex.def
+ texmf-dist/tex/latex/l3kernel/l3backend-luatex.lua
+ texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+ texmf-dist/tex/latex/l3kernel/l3backend-xetex.def
+ texmf-dist/tex/latex/l3kernel/l3debug.def
+ texmf-dist/tex/latex/l3kernel/l3doc.cls
+ texmf-dist/tex/latex/l3kernel/l3docstrip.tex
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso88591.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso885910.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso885911.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso885913.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso885914.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso885915.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso885916.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso88592.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso88593.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso88594.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso88595.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso88596.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso88597.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso88598.def
+ texmf-dist/tex/latex/l3kernel/l3str-enc-iso88599.def
+catalogue-alias l3backend
+catalogue-also l3packages l3experimental
+catalogue-contact-bugs https://github.com/latex3/latex3/issues
+catalogue-contact-home https://www.latex-project.org
+catalogue-contact-repository https://github.com/latex3/latex3
+catalogue-ctan /macros/latex/required/l3kernel
+catalogue-license lppl1.3c
+catalogue-topics format latex3

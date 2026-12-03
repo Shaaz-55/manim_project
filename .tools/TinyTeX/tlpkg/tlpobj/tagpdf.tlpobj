@@ -1,0 +1,43 @@
+name tagpdf
+category Package
+revision 81142
+shortdesc Code for PDF tagging using pdfLaTeX and LuaLaTeX
+longdesc The package contains the core code for tagging and
+longdesc accessibility used by the LaTeX kernel in the Tagged PDF
+longdesc project. See https://github.com/latex3/tagging-project for more
+longdesc information.
+containersize 44168
+containerchecksum 3c6ccf0d75476399b9a923e7a383042d43118eed6e8415b008c22ced889a4cfaecf42c39e16a5d9a94e8d9a55895d3a4a10edb63a1da1bd4fcdc3970474ebc16
+doccontainersize 3408920
+doccontainerchecksum 322c44c581b271db710be4238a0e208e9a5f89c4189632f0123261e58efc25b46cc61f85fbcbe046aee50340c1fb9013752ee49091e35b4ed9bcf26066da0be5
+srccontainersize 81504
+srccontainerchecksum edbb87a12f42c927a382c43721fa5e86811e00feb81eb5c5fb8ca1a065af929b0572592de9fc756f2f6c7d3b7dc9c30d2a69a8d8973a2089c1fcb99db0c12ced
+runfiles size=85
+ texmf-dist/tex/latex/tagpdf/latex-align-css.html
+ texmf-dist/tex/latex/tagpdf/latex-list-css.html
+ texmf-dist/tex/latex/tagpdf/tagpdf-base.sty
+ texmf-dist/tex/latex/tagpdf/tagpdf-debug-generic.sty
+ texmf-dist/tex/latex/tagpdf/tagpdf-debug-lua.sty
+ texmf-dist/tex/latex/tagpdf/tagpdf-debug.sty
+ texmf-dist/tex/latex/tagpdf/tagpdf-luatex.def
+ texmf-dist/tex/latex/tagpdf/tagpdf-mc-code-generic.sty
+ texmf-dist/tex/latex/tagpdf/tagpdf-mc-code-lua.sty
+ texmf-dist/tex/latex/tagpdf/tagpdf-ns-latex-book.def
+ texmf-dist/tex/latex/tagpdf/tagpdf-ns-mathml.def
+ texmf-dist/tex/latex/tagpdf/tagpdf-ns-pdf.def
+ texmf-dist/tex/latex/tagpdf/tagpdf-ns-pdf2.def
+ texmf-dist/tex/latex/tagpdf/tagpdf-parent-child-2.csv
+ texmf-dist/tex/latex/tagpdf/tagpdf-parent-child.csv
+ texmf-dist/tex/latex/tagpdf/tagpdf.lua
+ texmf-dist/tex/latex/tagpdf/tagpdf.sty
+ texmf-dist/tex/latex/tagpdf/tagpdfdocu-listings-support.ltx
+ texmf-dist/tex/latex/tagpdf/tagpdfdocu-patches.sty
+ texmf-dist/tex/latex/tagpdf/verbatim-af-latex-lab-testphase.ltx
+ texmf-dist/tex/latex/tagpdf/verbatim-alt-latex-lab-testphase.ltx
+ texmf-dist/tex/latex/tagpdf/verbatim-mo-latex-lab-testphase.ltx
+catalogue-contact-repository https://github.com/latex3/tagpdf
+catalogue-contact-support https://github.com/latex3/tagpdf/issues
+catalogue-ctan /macros/latex/contrib/tagpdf
+catalogue-license lppl1.3c
+catalogue-topics accessible
+catalogue-version 1.0j

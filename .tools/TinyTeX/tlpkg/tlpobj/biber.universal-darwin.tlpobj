@@ -1,0 +1,8 @@
+name biber.universal-darwin
+category Package
+revision 81372
+shortdesc universal-darwin files of biber
+containersize 71158440
+containerchecksum ef39187c30e8f868734c982ac0d1dfec9d5a41ef9bbd42d67ed45ee2401010200b3dd6b4058ed6db2b09d9852c4812e43bd7091a86f6774f0e4da8da2abda2bb
+binfiles arch=universal-darwin size=20670
+ bin/universal-darwin/biber

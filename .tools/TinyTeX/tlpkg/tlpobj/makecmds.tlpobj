@@ -1,0 +1,22 @@
+name makecmds
+category Package
+revision 81062
+shortdesc The new \makecommand command always (re)defines a command
+longdesc The package provides a \makecommand command, which is like
+longdesc \(re)newcommand except it always (re)defines a command. There
+longdesc is also \makeenvironment and \provideenvironment for
+longdesc environments.
+containersize 1376
+containerchecksum 4cdd9676be28503708b1f60bafa9a6c7d0437f5d0172f4566c0943f0db76731ddf3fc00ecc85cf8fe1e27ca175966b2c3ffc0942317f6d1e63607b5707345781
+doccontainersize 176344
+doccontainerchecksum 45844505ee18da4676a38cb50821879deeb80868a0a56a749ada69277036c6e4ea8d4f52109b4ec87ffe601b2dde349c9da06c85b4c060e743681a8ffb355ad1
+srccontainersize 4952
+srccontainerchecksum f51282261f11418d81e62e928bd0e8801fd3612668b5be638b9ff922e1c40b8dae277b3f430bcdf5457b3d8fa322a50e54a1113a6d966ced1a9ef49dca0d9912
+runfiles size=1
+ texmf-dist/tex/latex/makecmds/makecmds.sty
+catalogue-contact-bugs https://github.com/LaTeX-Package-Repositories/herries-press/issues
+catalogue-contact-repository https://github.com/LaTeX-Package-Repositories/herries-press
+catalogue-ctan /macros/latex/contrib/makecmds
+catalogue-license lppl1.3c
+catalogue-topics macro-supp tagged-pdf
+catalogue-version 1.0b

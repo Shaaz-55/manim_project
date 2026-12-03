@@ -1,0 +1,178 @@
+[
+  {
+    "input_text": "Pick a dot on this grid and follow it.",
+    "input_data": {
+      "input_text": "Pick a dot on this grid and follow it.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "pick-a-dot-on-this-grid-and-follow-it-9328d176.mp3",
+    "final_audio": "pick-a-dot-on-this-grid-and-follow-it-9328d176.mp3"
+  },
+  {
+    "input_text": "As the grid moves, your dot might travel quite a distance.",
+    "input_data": {
+      "input_text": "As the grid moves, your dot might travel quite a distance.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "as-the-grid-moves-your-dot-might-travel-quite-a-67973170.mp3",
+    "final_audio": "as-the-grid-moves-your-dot-might-travel-quite-a-67973170.mp3"
+  },
+  {
+    "input_text": "But watch the pink dot over here.",
+    "input_data": {
+      "input_text": "But watch the pink dot over here.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "but-watch-the-pink-dot-over-here-9fb9470f.mp3",
+    "final_audio": "but-watch-the-pink-dot-over-here-9fb9470f.mp3"
+  },
+  {
+    "input_text": "It goes straight to the origin.",
+    "input_data": {
+      "input_text": "It goes straight to the origin.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "it-goes-straight-to-the-origin-f47a48b9.mp3",
+    "final_audio": "it-goes-straight-to-the-origin-f47a48b9.mp3"
+  },
+  {
+    "input_text": "When a matrix transforms space, where can the outputs land, and which inputs get completely destroyed?",
+    "input_data": {
+      "input_text": "When a matrix transforms space, where can the outputs land, and which inputs get completely destroyed?",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "when-a-matrix-transforms-space-where-can-the-ec072022.mp3",
+    "final_audio": "when-a-matrix-transforms-space-where-can-the-ec072022.mp3"
+  },
+  {
+    "input_text": "The yellow line gives us one answer, the column space.",
+    "input_data": {
+      "input_text": "The yellow line gives us one answer, the column space.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "the-yellow-line-gives-us-one-answer-the-column-e0b3cbd8.mp3",
+    "final_audio": "the-yellow-line-gives-us-one-answer-the-column-e0b3cbd8.mp3"
+  },
+  {
+    "input_text": "Where did the pink dot start? On this line. Every input along it goes to zero. That line is the null space.",
+    "input_data": {
+      "input_text": "Where did the pink dot start? On this line. Every input along it goes to zero. That line is the null space.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "where-did-the-pink-dot-start-on-this-line-every-06a4b48d.mp3",
+    "final_audio": "where-did-the-pink-dot-start-on-this-line-every-06a4b48d.mp3"
+  },
+  {
+    "input_text": "Let's rewind and see why.",
+    "input_data": {
+      "input_text": "Let's rewind and see why.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "let-s-rewind-and-see-why-37ba9f2d.mp3",
+    "final_audio": "let-s-rewind-and-see-why-37ba9f2d.mp3"
+  },
+  {
+    "input_text": "Pick a dot on this grid and follow it.",
+    "input_data": {
+      "input_text": "Pick a dot on this grid and follow it.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "pick-a-dot-on-this-grid-and-follow-it-9328d176.mp3",
+    "final_audio": "pick-a-dot-on-this-grid-and-follow-it-9328d176.mp3"
+  },
+  {
+    "input_text": "As the grid moves, your dot might travel quite a distance.",
+    "input_data": {
+      "input_text": "As the grid moves, your dot might travel quite a distance.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "as-the-grid-moves-your-dot-might-travel-quite-a-67973170.mp3",
+    "final_audio": "as-the-grid-moves-your-dot-might-travel-quite-a-67973170.mp3"
+  },
+  {
+    "input_text": "But watch the pink dot over here.",
+    "input_data": {
+      "input_text": "But watch the pink dot over here.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "but-watch-the-pink-dot-over-here-9fb9470f.mp3",
+    "final_audio": "but-watch-the-pink-dot-over-here-9fb9470f.mp3"
+  },
+  {
+    "input_text": "It goes straight to the origin.",
+    "input_data": {
+      "input_text": "It goes straight to the origin.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "it-goes-straight-to-the-origin-f47a48b9.mp3",
+    "final_audio": "it-goes-straight-to-the-origin-f47a48b9.mp3"
+  },
+  {
+    "input_text": "When a matrix transforms space, where can the outputs land, and which inputs get completely destroyed?",
+    "input_data": {
+      "input_text": "When a matrix transforms space, where can the outputs land, and which inputs get completely destroyed?",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "when-a-matrix-transforms-space-where-can-the-ec072022.mp3",
+    "final_audio": "when-a-matrix-transforms-space-where-can-the-ec072022.mp3"
+  },
+  {
+    "input_text": "The yellow line gives us one answer, the column space.",
+    "input_data": {
+      "input_text": "The yellow line gives us one answer, the column space.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "the-yellow-line-gives-us-one-answer-the-column-e0b3cbd8.mp3",
+    "final_audio": "the-yellow-line-gives-us-one-answer-the-column-e0b3cbd8.mp3"
+  },
+  {
+    "input_text": "Where did the pink dot start? On this line. Every input along it goes to zero. That line is the null space.",
+    "input_data": {
+      "input_text": "Where did the pink dot start? On this line. Every input along it goes to zero. That line is the null space.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "where-did-the-pink-dot-start-on-this-line-every-06a4b48d.mp3",
+    "final_audio": "where-did-the-pink-dot-start-on-this-line-every-06a4b48d.mp3"
+  },
+  {
+    "input_text": "Let's rewind and see why.",
+    "input_data": {
+      "input_text": "Let's rewind and see why.",
+      "service": "edge",
+      "voice": "en-US-AndrewNeural",
+      "rate": "-4%"
+    },
+    "original_audio": "let-s-rewind-and-see-why-37ba9f2d.mp3",
+    "final_audio": "let-s-rewind-and-see-why-37ba9f2d.mp3"
+  }
+]

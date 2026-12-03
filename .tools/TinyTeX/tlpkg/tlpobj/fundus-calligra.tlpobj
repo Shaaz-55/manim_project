@@ -1,0 +1,20 @@
+name fundus-calligra
+category Package
+revision 79063
+shortdesc Support for the calligra font in LaTeX documents
+longdesc The package offers support for the calligra handwriting font,
+longdesc in LaTeX documents. The package is part of the fundus bundle.
+containersize 1588
+containerchecksum 7e60245a3f189287781554d0da56293cc985cd1ee93a329609bbe560f73f699a0e10a06b4f126a21beb3177f9e5a991127f42a4999ab27d5d03d453f14afb67e
+doccontainersize 207672
+doccontainerchecksum 9455459c45e22a5473eb8247260358446b86e6441d44c6f6f25698de31796cfba1db9cba5b177c3542f9e828765dd8ff7d9638f8a846d4f1c312750ae5d7f974
+srccontainersize 3492
+srccontainerchecksum 3ff49726c35a1e5c329b8aea0b43d102c4f570232cff5d0945c9d05581bd6af2a9120408483368e6c33d36189718b78ba8fd667e22d80ef953b6f050b00751a0
+runfiles size=1
+ texmf-dist/tex/latex/fundus-calligra/calligra.sty
+catalogue-contact-bugs https://codeberg.org/gene-TeX-libraries/fundus/issues
+catalogue-contact-repository https://codeberg.org/gene-TeX-libraries/fundus
+catalogue-ctan /macros/latex/contrib/fundus/calligra
+catalogue-license lppl1.3c
+catalogue-topics font-supp tagged-pdf
+catalogue-version 1.11

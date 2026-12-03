@@ -1,0 +1,23 @@
+name sttools
+category Package
+revision 81204
+shortdesc Various macros
+longdesc A collection of tools and macros, providing: miscellaneous
+longdesc float control, page styles for floats, even columns at end of
+longdesc twocolumn region, switching between one- and two-column
+longdesc anywhere,
+containersize 11948
+containerchecksum 1a88c238a08ee41811a45e29d06a3db79b6a35969252417757562bf9b103362d4d09dfc1bb86959ad3d9ee269ff30001b38b215ee81f5ef308f06b14582ff7b6
+doccontainersize 538064
+doccontainerchecksum b1abc60aa024a882bed86554e93762b2233a99a442a2c9fbf806dfd71c1efa604f83c3ce62cb1e39d21a8bbce2bfca0228447b2f2333cce28acdcf756dc3e86b
+srccontainersize 18416
+srccontainerchecksum 4753b6a7af8260a1437a6dadc3fc91d388a10e8e2720830c63975481e7cbc7a361a4c5f9407c620c0689ef29e5054c7aa1953ae434f4f746b3375e79dbb435e5
+runfiles size=22
+ texmf-dist/tex/latex/sttools/cuted.sty
+ texmf-dist/tex/latex/sttools/floatpag.sty
+ texmf-dist/tex/latex/sttools/flushend.sty
+ texmf-dist/tex/latex/sttools/stfloats.sty
+catalogue-ctan /macros/latex/contrib/sttools
+catalogue-license lppl1.3
+catalogue-topics collection tagged-pdf
+catalogue-version 3.6

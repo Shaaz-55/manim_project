@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:02,324
+Pick a dot on this grid and follow it.
+
+2
+00:00:02,424 --> 00:00:05,828
+As the grid moves, your dot might travel quite a distance.
+
+3
+00:00:05,928 --> 00:00:07,940
+But watch the pink dot over here.
+
+4
+00:00:08,028 --> 00:00:09,968
+It goes straight to the origin.
+
+5
+00:00:10,568 --> 00:00:13,194
+When a matrix transforms space, where can the
+
+6
+00:00:13,294 --> 00:00:16,588
+outputs land, and which inputs get completely destroyed?
+
+7
+00:00:16,634 --> 00:00:19,918
+The yellow line gives us one answer, the column space.
+
+8
+00:00:20,422 --> 00:00:23,971
+Where did the pink dot start? On this line. Every input
+
+9
+00:00:24,071 --> 00:00:27,354
+along it goes to zero. That line is the null space.
+
+10
+00:00:28,022 --> 00:00:29,938
+Let's rewind and see why.
+

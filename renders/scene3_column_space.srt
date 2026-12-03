@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:07,000
+Which targets can these columns reach? Start at the origin and aim for the point two units straight up.
+
+2
+00:00:07,000 --> 00:00:15,000
+Take two thirds of a green step backwards. Then take four thirds of a red step forwards. You're there.
+
+3
+00:00:15,000 --> 00:00:22,000
+Move the target. The step sizes change, but we can still reach it. These two directions aren't parallel.
+
+4
+00:00:22,000 --> 00:00:30,000
+Together they cover the plane. Gather every possible output into one set, and you've found the column space.
+
+5
+00:00:30,000 --> 00:00:37,000
+Here the column space has two dimensions. Its dimension is called the rank, so this matrix has rank two.
+
+6
+00:00:37,000 --> 00:00:44,000
+Its determinant is three. For a square matrix, a nonzero determinant always gives full rank.
+
+7
+00:00:44,000 --> 00:00:52,000
+How does that picture change with these new columns? One ends at one, two. The other goes twice as far.
+
+8
+00:00:52,000 --> 00:00:59,000
+The grid squares close up like a folding sheet. Both arrows now point along the same yellow line.
+
+9
+00:00:59,000 --> 00:01:06,000
+Even a point just off the line is unreachable. On the line, every point is reachable.
+
+10
+00:01:06,000 --> 00:01:14,000
+The columns are linearly dependent. The column space is the line y equals two x. The rank is one.
+
+11
+00:01:14,000 --> 00:01:21,000
+Make both columns zero. Everything lands at the origin, a single point with dimension zero. That's rank zero.
+
+12
+00:01:21,000 --> 00:01:30,000
+So remember, the column space is the span of the columns, all their possible combinations. Rank counts its dimensions.

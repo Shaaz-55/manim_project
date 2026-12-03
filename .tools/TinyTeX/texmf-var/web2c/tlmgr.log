@@ -1,0 +1,11 @@
+[Thu Dec  3 00:38:46 2026] install: cbfonts-fd
+[Thu Dec  3 00:38:47 2026] install: doublestroke
+[Thu Dec  3 00:39:21 2026] install: dvisvgm.universal-darwin
+[Thu Dec  3 00:39:21 2026] install: dvisvgm
+[Thu Dec  3 00:39:21 2026] install: fundus-calligra
+[Thu Dec  3 00:39:21 2026] install: physics
+[Thu Dec  3 00:39:21 2026] install: relsize
+[Thu Dec  3 00:39:21 2026] install: wasy
+[Thu Dec  3 00:39:21 2026] install: wasysym
+[Thu Dec  3 00:39:21 2026] command: mktexlsr
+[Thu Dec  3 00:39:22 2026] command: updmap-sys

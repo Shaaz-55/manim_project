@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:05,000
+Where can a matrix send a point? Which inputs land at zero?
+
+2
+00:00:05,000 --> 00:00:10,000
+Three points go in. The pink dot starts away from the origin.
+
+3
+00:00:10,000 --> 00:00:15,000
+The grid flattens like a sheet seen edge on. The outputs line up.
+
+4
+00:00:15,000 --> 00:00:20,000
+The yellow line contains every reachable output. That's the column space.
+
+5
+00:00:20,000 --> 00:00:25,000
+This pink line passes through our starting dot. It maps to zero.
+
+6
+00:00:25,000 --> 00:00:30,000
+So remember, column space tracks reachable outputs. Null space tracks inputs sent to zero.

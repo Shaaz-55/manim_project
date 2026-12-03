@@ -1,0 +1,18 @@
+name physics
+category Package
+revision 74247
+shortdesc Macros supporting the Mathematics of Physics
+longdesc The package defines simple and flexible macros for typesetting
+longdesc equations in the languages of vector calculus and linear
+longdesc algebra, using Dirac notation.
+containersize 5900
+containerchecksum dc929ccb814c7ac480a631f3c0bc143cff1627eeae9a4cd8a058ea634563bc1d7bd078775f5e6b24c0ef8e2dcff28cdf0f8940162f777bc283370b42da13214f
+doccontainersize 232876
+doccontainerchecksum 8b6d52eb43f3c3717e4ec285d3ff8e4013a6e23eb627b9ecd98e3d4eec89157675b501f2824d5f6ff9a1f321489d66062e78126129465a6e47dba54b08592533
+runfiles size=8
+ texmf-dist/tex/latex/physics/physics.sty
+catalogue-also physics-patch
+catalogue-ctan /macros/latex/contrib/physics
+catalogue-license lppl
+catalogue-topics physics maths
+catalogue-version 1.3

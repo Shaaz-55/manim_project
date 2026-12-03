@@ -1,0 +1,26 @@
+name fontaxes
+category Package
+revision 80942
+shortdesc Additional font selection axes for LaTeX
+longdesc The package adds several new font axes on top of LaTeX's New
+longdesc Font Selection Scheme. In particular, it splits the shape axis
+longdesc into a primary and a secondary shape axis, and it adds three
+longdesc new axes to deal with the different figure versions offered by
+longdesc many professional fonts. This package has nowadays been
+longdesc deprecated in favour of the figureversions package.
+depend figureversions
+containersize 4104
+containerchecksum 711914d142bc50c04cdb35294c8ba3d3802a337b436d97a6ab924a1e6b7e027d5307396320668b37e77df0491f0ab806326a1524d5c3c83ee8c0d0dc1eb356fb
+doccontainersize 97472
+doccontainerchecksum efcab8104c7a0e0cf1b900c32b93f79e03f72af37d6a22ea6d58645328b65d3bddd578f9e94531483917aedb9d0f3fbf5e170b00e6490dd839f47a12cee26baf
+srccontainersize 3564
+srccontainerchecksum cc64a943c8614b926bb7026880f6f4b4d0f709ffde676d2b723f08583946ceebf8148a6ffd63eb4f8efb294a28f25626694cc9f131caa854771d16aa0914a9f9
+runfiles size=5
+ texmf-dist/tex/latex/fontaxes/fontaxes-v1.sty
+ texmf-dist/tex/latex/fontaxes/fontaxes.sty
+catalogue-contact-bugs https://github.com/ummels/fontaxes/issues
+catalogue-contact-repository https://github.com/ummels/fontaxes
+catalogue-ctan /macros/latex/contrib/fontaxes
+catalogue-license lppl1.3c
+catalogue-topics font-use obsolete tagged-pdf
+catalogue-version 2.0.2

@@ -1,0 +1,20 @@
+name gettitlestring
+category Package
+revision 81207
+shortdesc Clean up title references
+longdesc Cleans up the title string (removing \label commands) for
+longdesc packages (such as nameref) that typeset such strings.
+containersize 2820
+containerchecksum d74d33f5e21dfaa8c5445b6b49c7039da05298cfde8b3e66ec56f423d17aeee1cd8f3b266670331c9c5169848d3e28ac8b26d46e391923aa6b0b7f64de417afa
+doccontainersize 337860
+doccontainerchecksum 61384b1c2f9b0e33e5ad2d53c06c23f616de969f03b66e4caee433da01afeece4c7b2b91b190ad79d89506880b73421ddd624bbfe4b78280202c255a9194231f
+srccontainersize 6524
+srccontainerchecksum 45cd569a285c3ab6589d962c500fdcad614c5ea01f961cb4c5180b3fd71f1d30c5c6a5dc9800b28d890cde2ebddd5ec9d439a371b9ba70749fc889a6cf572da2
+runfiles size=3
+ texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+catalogue-contact-bugs https://github.com/LaTeX-Package-Repositories/gettitlestring/issues
+catalogue-contact-repository https://github.com/LaTeX-Package-Repositories/gettitlestring
+catalogue-ctan /macros/latex/contrib/gettitlestring
+catalogue-license lppl1.3
+catalogue-topics macro-supp tagged-pdf
+catalogue-version 1.6a

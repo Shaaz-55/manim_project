@@ -1,0 +1,82 @@
+%%
+%% This is file `fc-german-ch.def',
+%% generated with the docstrip utility.
+%%
+%% The original source files were:
+%%
+%% fmtcount.dtx  (with options: `fc-german-ch.def')
+%% 
+%%  fmtcount.dtx
+%%  Copyright 2026 Nicola Talbot (inactive), Vincent Belaïche and Erik Nijenhuis
+%% 
+%%  This work may be distributed and/or modified under the
+%%  conditions of the LaTeX Project Public License, either version 1.3
+%%  of this license or (at your option) any later version.
+%%  The latest version of this license is in
+%%    http://www.latex-project.org/lppl.txt
+%%  and version 1.3 or later is part of all distributions of LaTeX
+%%  version 2005/12/01 or later.
+%% 
+%%  This work has the LPPL maintenance status `maintained'.
+%% 
+%%  The Current Maintainer of this work is Nicola Talbot (inactive), Vincent Belaïche and Erik Nijenhuis.
+%% 
+%%  This work consists of the files fmtcount.dtx and fmtcount.ins and the derived files fc-american.def, fc-brazilian.def, fc-british.def, fc-dutch.def, fc-english.def, fc-francais.def, fc-french.def, fc-frenchb.def, fc-german-at-1901.def, fc-german-at.def, fc-german-austria-1901.def, fc-german-austria.def, fc-german-ch-1901.def, fc-german-ch.def, fc-german-de-1901.def, fc-german-de.def, fc-german-germany-1901.def, fc-german-germany.def, fc-german-switzerland-1901.def, fc-german-switzerland.def, fc-german.def, fc-germanb.def, fc-italian.def, fc-ngerman.def, fc-ngermanb.def, fc-portuges.def, fc-portuguese.def, fc-spanish.def, fc-UKenglish.def, fc-USenglish.def, fcnumparser.sty, fcprefix.sty, fmtcount.sty.
+%% 
+\ProvidesFCLanguage{german-ch}[2026/09/02]%
+\FCloadlang{german}%
+\global\let\@ordinalMgermanswiss\@ordinalMgerman
+\global\let\@ordinalFgermanswiss\@ordinalFgerman
+\global\let\@ordinalNgermanswiss\@ordinalNgerman
+\newcommand*{\@numberstringMgermanswiss}[2]{%
+  \@fc@german@numberstringsetup
+  \let\fc@german@sz\fc@german@ss
+  \@@numberstringgerman{#1}{#2}%
+}%
+\global\let\@numberstringMgermanswiss\@numberstringMgermanswiss
+\global\let\@numberstringFgermanswiss=\@numberstringMgermanswiss
+\global\let\@numberstringNgermanswiss=\@numberstringMgermanswiss
+\newcommand*{\@NumberstringMgermanswiss}[2]{%
+  \@numberstringMgermanswiss{#1}{\@@num@str}%
+  \edef#2{\noexpand\MakeUppercase\expandonce\@@num@str}%
+}%
+\global\let\@NumberstringMgermanswiss\@NumberstringMgermanswiss
+\global\let\@NumberstringFgermanswiss=\@NumberstringMgermanswiss
+\global\let\@NumberstringNgermanswiss=\@NumberstringMgermanswiss
+\newcommand*{\@ordinalstringMgermanswiss}[2]{%
+  \@fc@german@ordinalstringMsetup
+  \let\fc@german@sz\fc@german@ss
+  \@@ordinalstringgerman{#1}{#2}%
+}%
+\global\let\@ordinalstringMgermanswiss\@ordinalstringMgermanswiss
+\newcommand*{\@ordinalstringFgermanswiss}[2]{%
+  \@fc@german@ordinalstringFsetup
+  \let\fc@german@sz\fc@german@ss
+  \@@ordinalstringgerman{#1}{#2}%
+}%
+\global\let\@ordinalstringFgermanswiss\@ordinalstringFgermanswiss
+\newcommand*{\@ordinalstringNgermanswiss}[2]{%
+  \@fc@german@ordinalstringNsetup
+  \let\fc@german@sz\fc@german@ss
+  \@@ordinalstringgerman{#1}{#2}%
+}%
+\global\let\@ordinalstringNgermanswiss\@ordinalstringNgermanswiss
+\newcommand*{\@OrdinalstringMgermanswiss}[2]{%
+ \@ordinalstringMgermanswiss{#1}{\@@num@str}%
+ \edef#2{\noexpand\MakeUppercase\expandonce\@@num@str}%
+}%
+\global\let\@OrdinalstringMgermanswiss\@OrdinalstringMgermanswiss
+\newcommand*{\@OrdinalstringFgermanswiss}[2]{%
+ \@ordinalstringFgermanswiss{#1}{\@@num@str}%
+ \edef#2{\noexpand\MakeUppercase\expandonce\@@num@str}%
+}%
+\global\let\@OrdinalstringFgermanswiss\@OrdinalstringFgermanswiss
+\newcommand*{\@OrdinalstringNgermanswiss}[2]{%
+ \@ordinalstringNgermanswiss{#1}{\@@num@str}%
+ \edef#2{\noexpand\MakeUppercase\expandonce\@@num@str}%
+}%
+\global\let\@OrdinalstringNgermanswiss\@OrdinalstringNgermanswiss
+\FCaliaslang{german-ch}{germanswiss}%
+\endinput
+%%
+%% End of file `fc-german-ch.def'.

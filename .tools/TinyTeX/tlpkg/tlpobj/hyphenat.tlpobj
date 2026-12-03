@@ -1,0 +1,23 @@
+name hyphenat
+category Package
+revision 81065
+shortdesc Disable/enable hyphenation
+longdesc This package can disable all hyphenation or enable hyphenation
+longdesc of non-alphabetics or monospaced fonts. The package can also
+longdesc enable hyphenation within words that contain non-alphabetic
+longdesc characters (e.g., that include underscores), and hyphenation of
+longdesc text typeset in monospaced (e.g., cmtt) fonts.
+containersize 1716
+containerchecksum abde4cdf01c9753485d6fdca254885fe0dbd6dc827ed67404f5911ef440eca0c01d9ab299a2f962ccaa6e8f3d7d15be525f4387d7208214a438d377a6d745d9e
+doccontainersize 264272
+doccontainerchecksum 00a4ec79a9d17684a52d9192468adf5a76a82aa81b5901f3390ee12df1e85164cc0a9dab63efb093400c8acf2d12afddf3b591381381ce30be853665239b5f15
+srccontainersize 10072
+srccontainerchecksum 34e167684f937091e14c614f7e1bcde98de16746a9611fad3803ffff04c7fcec08e16f114d26a0fa4787c01bcd6ddd915bed73abe921f65a20d66ba8177528a3
+runfiles size=2
+ texmf-dist/tex/latex/hyphenat/hyphenat.sty
+catalogue-contact-bugs https://github.com/LaTeX-Package-Repositories/herries-press/issues
+catalogue-contact-repository https://github.com/LaTeX-Package-Repositories/herries-press
+catalogue-ctan /macros/latex/contrib/hyphenat
+catalogue-license lppl1.3c
+catalogue-topics hyphenation tagged-pdf
+catalogue-version 2.3d

@@ -1,0 +1,39 @@
+name mathtools
+category Package
+revision 81118
+shortdesc Mathematical tools to use with amsmath
+longdesc Mathtools provides a series of packages designed to enhance the
+longdesc appearance of documents containing a lot of mathematics. The
+longdesc main backbone is amsmath, so those unfamiliar with this
+longdesc required part of the LaTeX system will probably not find the
+longdesc packages very useful. Mathtools provides many useful tools for
+longdesc mathematical typesetting. It is based on amsmath and fixes
+longdesc various deficiencies of amsmath and standard LaTeX. It
+longdesc provides: Extensible symbols, such as brackets, arrows,
+longdesc harpoons, etc.; Various symbols such as \coloneqq (:=); Easy
+longdesc creation of new tag forms; Showing equation numbers only for
+longdesc referenced equations; Extensible arrows, harpoons and
+longdesc hookarrows; Starred versions of the amsmath matrix environments
+longdesc for specifying the column alignment; More building blocks:
+longdesc multlined, cases-like environments, new gathered environments;
+longdesc Maths versions of \makebox, \llap, \rlap etc.; Cramped math
+longdesc styles; and more... Mathtools requires mhsetup.
+depend amsmath
+depend tools
+containersize 20620
+containerchecksum 5c24276e2a85e6b1494f00cc710f0aac72617fc9d120e92d05a91582a7e2b239e3c5ada4703e528cb1843932c928a33c9f3506f5445bea1aa82ed61c91726b73
+doccontainersize 1125340
+doccontainerchecksum b4241c3ee446d17b183234b786005dc73dd075a304c4000aea189c1493457cfbff79cffa366704feaf921f467e2f0a4041a78af4871a2248a88edac36a3cb6b7
+srccontainersize 91524
+srccontainerchecksum 95fda0c5eb2f7fedf04cddf91ad82578c2bdb2844cae2045ca793bbfaf9f3c8f77d46a64e7d93e58fc5e9e8857ad719945a2a227499852c72141e297ab21b60b
+runfiles size=30
+ texmf-dist/tex/latex/mathtools/empheq.sty
+ texmf-dist/tex/latex/mathtools/mathtools.sty
+ texmf-dist/tex/latex/mathtools/mhsetup.sty
+catalogue-also mhsetup empheq
+catalogue-contact-bugs https://github.com/latex3/mathtools/issues
+catalogue-contact-repository https://github.com/latex3/mathtools
+catalogue-ctan /macros/latex/contrib/mathtools
+catalogue-license lppl1.3c
+catalogue-topics maths tagged-pdf-partially
+catalogue-version 1.32

@@ -1,0 +1,30 @@
+name dvisvgm
+category TLCore
+revision 77830
+shortdesc Convert DVI, EPS, and PDF files to Scalable Vector Graphics format (SVG)
+longdesc Dvisvgm is a command line utility that converts TeX DVI as well
+longdesc as EPS and PDF files to the XML-based Scalable Vector Graphics
+longdesc (SVG) format. It provides full font support including virtual
+longdesc fonts, font maps, and sub-fonts. If necessary, dvisvgm
+longdesc vectorizes Metafont's bitmap output in order to always create
+longdesc lossless scalable output. The embedded SVG fonts can optionally
+longdesc be replaced with graphics paths so that applications that do
+longdesc not support SVG fonts are enabled to render the graphics
+longdesc properly. Besides many other features, dvisvgm also supports
+longdesc color, emTeX, tpic, papersize, PDF mapfile and PostScript
+longdesc specials. Users will need a working TeX installation including
+longdesc the kpathsea library. For more detailed information, see the
+longdesc project page.
+depend dvisvgm.ARCH
+containersize 880
+containerchecksum da2bcc4794bd3dac2ef79c90a496e5d221db300825fcebb5cb56c32b5f03b136d21ebd686a06414ed2a97fc7e9b1440d4c6b7df72933065fb426782adc4feb99
+doccontainersize 122212
+doccontainerchecksum 781d0c0d59005e7c0f180a1a2772506cd30c1bc589b68cd0de785a76cc0d11887bf87ca56aa917b54ffdd7bff46b5fd3dec03825989e3daa1c963b6a04c10b10
+catalogue-contact-announce https://dvisvgm.de/News
+catalogue-contact-bugs https://github.com/mgieseki/dvisvgm/issues
+catalogue-contact-home https://dvisvgm.de
+catalogue-contact-repository https://github.com/mgieseki/dvisvgm
+catalogue-ctan /dviware/dvisvgm
+catalogue-license gpl3+
+catalogue-topics dvi-proc
+catalogue-version 3.6

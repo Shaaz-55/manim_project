@@ -1,0 +1,58 @@
+[Thu Dec  3 00:39:21 2026] running mktexlsr
+[Thu Dec  3 00:39:22 2026] success, output:
+
+--end of output of mktexlsr.
+
+[Thu Dec  3 00:39:22 2026] running updmap-sys
+[Thu Dec  3 00:39:22 2026] success, output:
+updmap will read the following updmap.cfg files (in precedence order):
+  /Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-dist/web2c/updmap.cfg
+updmap may write changes to the following updmap.cfg file:
+  /Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-config/web2c/updmap.cfg
+dvips output dir: "/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-var/fonts/map/dvips/updmap"
+pdftex output dir: "/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-var/fonts/map/pdftex/updmap"
+dvipdfmx output dir: "/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-var/fonts/map/dvipdfmx/updmap"
+
+updmap is creating new map files
+using the following configuration:
+  LW35 font names                  : URWkb (/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-dist/web2c/updmap.cfg)
+  prefer outlines                  : true (/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-dist/web2c/updmap.cfg)
+  texhash enabled                  : true
+  download standard fonts (dvips)  : true (/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-dist/web2c/updmap.cfg)
+  download standard fonts (pdftex) : true (/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-dist/web2c/updmap.cfg)
+  jaEmbed replacement string       : haranoaji (/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-dist/web2c/updmap.cfg)
+  jaVariant replacement string     : -04 (/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-dist/web2c/updmap.cfg)
+  scEmbed replacement string       : arphic (/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-dist/web2c/updmap.cfg)
+  tcEmbed replacement string       : arphic (/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-dist/web2c/updmap.cfg)
+  koEmbed replacement string       : baekmuk (/Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-dist/web2c/updmap.cfg)
+  create a mapfile for pxdvi       : false (default)
+
+Scanning for LW35 support files  [  3 files]
+Scanning for MixedMap entries    [ 11 files]
+Scanning for KanjiMap entries    [  0 files]
+Scanning for Map entries         [ 35 files]
+
+Generating output for dvipdfmx...
+Generating output for ps2pk...
+Generating output for dvips...
+Generating output for pdftex...
+
+Files generated:
+  /Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-var/fonts/map/dvips/updmap:
+       15840 2026-12-03 00:39:22 builtin35.map
+       21313 2026-12-03 00:39:22 download35.map
+      482803 2026-12-03 00:39:22 psfonts_pk.map
+      490319 2026-12-03 00:39:22 psfonts_t1.map
+      490314 2026-12-03 00:39:22 ps2pk.map
+      490319 2026-12-03 00:39:22 psfonts.map = psfonts_t1.map
+  /Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-var/fonts/map/pdftex/updmap:
+      490321 2026-12-03 00:39:22 pdftex_dl14.map
+      488656 2026-12-03 00:39:22 pdftex_ndl14.map
+      490321 2026-12-03 00:39:22 pdftex.map = pdftex_dl14.map
+  /Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-var/fonts/map/dvipdfmx/updmap:
+         363 2026-12-03 00:39:22 kanjix.map
+
+Transcript written on: /Users/shaaz/Desktop/maths_ass/.tools/TinyTeX/texmf-var/web2c/updmap.log
+updmap: updating ls-R files.
+--end of output of updmap-sys.
+
